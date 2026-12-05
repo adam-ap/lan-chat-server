@@ -202,4 +202,10 @@ static/style.css   CRT terminal theme
 static/app.js      client: login, live stream, commands, reconnects
 docs/              screenshots
 CHANGELOG.md       version history
+LICENSE            MIT license
 ```
+
+## License
+
+[MIT](LICENSE). You're free to use, change and share this code, as long as you keep the
+copyright notice. Ideas and pull requests are welcome.
