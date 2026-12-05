@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+# chat logs written with --log
+*.log
+chat*.txt

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#020a04">
+  <meta name="color-scheme" content="dark">
+  <title>TERMINAL LAN CHAT</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="theme-green">
+  <div class="crt">
+    <header class="bar">
+      <span class="brand">TERMINAL LAN CHAT <span class="ver">v2.0</span></span>
+      <span id="status" class="status">BOOTING</span>
+      <span class="spacer"></span>
+      <button id="usersBtn" class="btn" type="button" aria-controls="panel">USERS [<span id="count">0</span>]</button>
+    </header>
+
+    <main class="main">
+      <section id="screen" class="screen" aria-live="polite" aria-label="Chat log">
+        <div id="log"></div>
+      </section>
+      <button id="jump" class="btn jump" type="button" hidden>&#9660; NEW MESSAGES</button>
+      <aside id="panel" class="panel" aria-label="Online users">
+        <p class="panel-title">// ONLINE</p>
+        <ul id="users"></ul>
+        <p class="panel-title">// INVITE</p>
+        <div id="share" class="share"></div>
+        <p class="hint">Tap a user to send a private message.</p>
+      </aside>
+    </main>
+
+    <div id="typing" class="typing" aria-live="polite"></div>
+
+    <form id="form" class="inputline" autocomplete="off">
+      <label id="prompt" for="input" class="prompt">&gt;</label>
+      <input id="input" type="text" maxlength="1000" autocomplete="off" autocorrect="off"
+             autocapitalize="off" spellcheck="false" enterkeyhint="send" disabled>
+      <button class="btn send" type="submit">SEND</button>
+    </form>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
